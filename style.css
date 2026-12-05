@@ -10,3 +10,36 @@
 @media(max-width:850px){.nav{gap:17px}.hero{grid-template-columns:1fr .8fr}.hero-visual{transform:scale(.82)}.skills-grid{grid-template-columns:1fr 1fr}.about-grid{gap:40px}.hero h1{font-size:82px}}
 @media(max-width:650px){.topbar{height:66px;padding:0 6%}.menu-toggle{display:block}.nav{display:none;position:absolute;top:65px;left:0;right:0;background:#0c1422;padding:20px 6%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav-link{padding:14px 0;border-bottom:1px solid var(--line)}.nav-contact{margin-top:12px;text-align:center}.hero{display:block;padding-top:75px;padding-bottom:90px;min-height:auto}.hero h1{font-size:clamp(70px,18vw,100px)}.hero-visual{height:370px;margin-top:10px;transform:scale(.83)}.hero-bottom{font-size:7px;gap:10px}.hero-bottom span:nth-child(2){display:none}.about-section,.skills-section,.journey-section,.projects-section{padding-top:85px;padding-bottom:85px}.section-heading h2{font-size:46px}.about-grid{grid-template-columns:1fr;gap:35px}.about-facts{grid-template-columns:1fr 1fr}.skills-grid{grid-template-columns:1fr 1fr;gap:9px}.skill-card{padding:18px 14px;min-height:225px}.project-toolbar{display:block}.filters{margin-top:18px;flex-wrap:wrap}.project-grid{grid-template-columns:1fr}.project-art{height:190px}.timeline-item{grid-template-columns:95px 12px 1fr;gap:12px}.timeline-date{font-size:8px}.timeline-body h3{font-size:14px}.contact-section{padding:85px 0 55px}.contact-bottom{display:block}.contact-bottom .button{margin-top:12px}.contact-links{gap:18px;flex-direction:column}.footer{flex-wrap:wrap}.footer>span:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+.profile-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.profile-frame {
+  width: 310px;
+  height: 370px;
+  padding: 6px;
+  border: 2px solid #38bdf8;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 0 40px rgba(56, 189, 248, 0.2);
+  transform: rotate(2deg);
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 18px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .profile-frame {
+    width: 240px;
+    height: 290px;
+  }
+}
